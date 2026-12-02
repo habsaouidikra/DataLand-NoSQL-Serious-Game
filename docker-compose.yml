@@ -1,0 +1,14 @@
+# Local MongoDB instance for the DataQuest backend.
+# Usage: docker compose up -d
+services:
+  mongodb:
+    image: mongo:7
+    container_name: dataquest-mongodb
+    ports:
+      - "27017:27017"
+    volumes:
+      - dataquest-mongo-data:/data/db
+    restart: unless-stopped
+
+volumes:
+  dataquest-mongo-data:

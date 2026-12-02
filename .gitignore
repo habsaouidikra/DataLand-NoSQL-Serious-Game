@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+
+# Environment / secrets
+.env
+*.env
+!.env.example
+
+# Media too large for git (hosted in GitHub Releases instead)
+*.mp4
+*.mov
+*.mkv
+
+# Logs & OS / editor files
+npm-debug.log*
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
